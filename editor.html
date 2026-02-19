@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Editor | Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/editor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="editor-container">
+        <!-- Sidebar / Header -->
+        <header class="editor-header">
+            <h2><i class="fas fa-edit"></i> Content Editor</h2>
+            <div class="actions">
+                <a href="home.html" target="_blank" class="btn secondary">Preview Site</a>
+                <button id="save-btn" class="btn primary"><i class="fas fa-download"></i> Save Changes</button>
+            </div>
+        </header>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="details">Profile Details</button>
+            <button class="tab-btn" data-tab="social">Social Links</button>
+            <button class="tab-btn" data-tab="projects">Projects</button>
+            <button class="tab-btn" data-tab="experience">Experience & Education</button>
+        </div>
+
+        <!-- Content Forms -->
+        <div class="tab-content" id="details">
+            <h3>Personal Information</h3>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="p-name">
+                </div>
+                <div class="form-group">
+                    <label>Role / Title</label>
+                    <input type="text" id="p-role">
+                </div>
+                <div class="form-group">
+                    <label>Qualification</label>
+                    <input type="text" id="p-qualification">
+                </div>
+                <div class="form-group">
+                    <label>Badge Text</label>
+                    <input type="text" id="p-badge">
+                </div>
+                <div class="form-group full-width">
+                    <label>Profile Image URL</label>
+                    <input type="text" id="p-image">
+                </div>
+                <div class="form-group full-width">
+                    <label>Bio Summary</label>
+                    <textarea id="p-summary" rows="4"></textarea>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content hidden" id="social">
+            <h3>Social Information</h3>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="text" id="s-email">
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="text" id="s-phone">
+                </div>
+                <div class="form-group">
+                    <label>LinkedIn URL</label>
+                    <input type="text" id="s-linkedin">
+                </div>
+                <div class="form-group">
+                    <label>LeetCode URL</label>
+                    <input type="text" id="s-leetcode">
+                </div>
+                <div class="form-group">
+                    <label>Google Cloud URL</label>
+                    <input type="text" id="s-google">
+                </div>
+                <div class="form-group">
+                    <label>GitHub URL</label>
+                    <input type="text" id="s-github">
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content hidden" id="projects">
+            <h3>Projects</h3>
+            <div id="projects-container">
+                <!-- Projects will be injected here via JS -->
+            </div>
+            <button id="add-project-btn" class="btn secondary small">+ Add New Project</button>
+        </div>
+
+        <div class="tab-content hidden" id="experience">
+            <h3>Experience</h3>
+            <div id="experience-container"></div>
+
+            <h3 style="margin-top: 2rem;">Education</h3>
+            <div id="education-container"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/profile-data.js"></script>
+    <script src="js/editor.js"></script>
+</body>
+
+</html>

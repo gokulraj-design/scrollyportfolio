@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Developer Portfolio</title>
+    <meta name="description" content="A cinematic scrollytelling portfolio experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/academic.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-text">0%</div>
+    </div>
+
+    <!-- The Scroll Track (defines the total scroll height) -->
+    <div class="scroll-track">
+
+        <!-- Sticky Container for Canvas & Overlay -->
+        <div class="sticky-container">
+
+            <canvas id="hero-hero"></canvas>
+
+            <div class="overlay-container">
+                <div class="overlay-section" data-trigger="0.1">
+                    <h1 class="hero-title" id="hero-name">Gokul Raj</h1>
+                    <p class="hero-subtitle" id="hero-role">AI Developer</p>
+                </div>
+
+                <div class="overlay-section align-left" data-trigger="0.35">
+                    <h2>Digital Craftsmanship</h2>
+                    <p>I build immersive web experiences that merge art and engineering.</p>
+                </div>
+
+                <div class="overlay-section align-right" data-trigger="0.65">
+                    <h2>Performance First</h2>
+                    <p>Seamless interactions powered by WebGL and optimized algorithms.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- Internships / Experience Section -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div id="experience-grid" class="experience-grid">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Internships</h2>
+            <div id="internships-grid" class="experience-grid">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div id="certifications-grid" class="certifications-grid">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Selected Works</h2>
+            <div id="projects-grid" class="projects-grid">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact me</h2>
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form action="https://formspree.io/f/mbdadwra" method="POST" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="How can I help you?"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" id="send-btn">
+                            <span class="btn-text">Send</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links-container">
+                    <h3>Connect With Me</h3>
+                    <div class="social-grid">
+                        <a href="#" class="social-card" id="link-linkedin">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="social-card" id="link-leetcode">
+                            <i class="fas fa-code"></i>
+                            <span>LeetCode</span>
+                        </a>
+                        <a href="#" class="social-card" id="link-amypo">
+                            <i class="fas fa-robot"></i>
+                            <span>Amypo</span>
+                        </a>
+                        <a href="#" class="social-card" id="link-digri-ai">
+                            <i class="fas fa-brain"></i>
+                            <span>Digri AI</span>
+                        </a>
+                        <a href="#" class="social-card" id="link-google-cloud">
+                            <i class="fab fa-google"></i>
+                            <span>Google Cloud</span>
+                        </a>
+                        <a href="#" class="social-card" id="link-github">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p id="footer-text"></p>
+            <p style="font-size: 0.8rem; margin-top: 10px; color: #666;">Designed with Academic Elegance</p>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    <script src="js/profile-data.js"></script>
+    <script src="js/academic.js"></script>
+</body>
+
+</html>
